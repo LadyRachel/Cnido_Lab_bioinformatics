@@ -1,3 +1,7 @@
+The process of once on Elkhorn, how do you get to our lab group's page
+cd /groups/macias-munoz_lab
+cd INSERT page name you want to navigate to here
+
 # Introduction to Git and GitHub
 
 This will walk you through using Git, GitHub, RStudio to interact with both, and, along the way, practice using Quarto and RStudio. Cool! The content has been adapted from a [workshop](https://rstudio-conf-2020.github.io/r-for-excel/github.html) that Openscapes developed.
